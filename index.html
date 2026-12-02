@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>从夜间巡房到人机共护 · INT6140 个人作品集</title>
+<style>
+  :root {
+    --primary: #17365D;
+    --accent: #2E86C1;
+    --text: #1F1F1F;
+    --muted: #5F6368;
+    --bg: #FFFFFF;
+    --bg-soft: #F5F8FB;
+    --line: #E3E8EE;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: var(--text);
+    line-height: 1.85;
+    background: var(--bg);
+    font-size: 16px;
+  }
+  header.hero {
+    background: linear-gradient(135deg, #0F2A4A 0%, #17365D 55%, #1F4E79 100%);
+    color: #fff;
+    padding: 72px 24px 60px;
+    text-align: center;
+  }
+  header.hero .kicker {
+    font-size: 13px; letter-spacing: 3px; opacity: .8; text-transform: uppercase; margin-bottom: 18px;
+  }
+  header.hero h1 { font-size: 34px; font-weight: 700; line-height: 1.35; margin-bottom: 14px; }
+  header.hero .sub { font-size: 17px; opacity: .92; margin-bottom: 22px; }
+  header.hero .meta { font-size: 13px; opacity: .72; }
+  nav.toc {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,.96); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+    display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; padding: 12px 16px;
+  }
+  nav.toc a {
+    color: var(--primary); text-decoration: none; font-size: 14px; padding: 6px 14px;
+    border-radius: 20px; transition: all .2s;
+  }
+  nav.toc a:hover { background: var(--bg-soft); color: var(--accent); }
+  main { max-width: 860px; margin: 0 auto; padding: 40px 24px 80px; }
+  section.block { margin-bottom: 56px; }
+  section.block h2 {
+    font-size: 24px; color: var(--primary); margin-bottom: 8px; padding-bottom: 10px;
+    border-bottom: 3px solid var(--accent); display: inline-block;
+  }
+  section.block .tag {
+    display: inline-block; font-size: 12px; color: var(--accent); background: var(--bg-soft);
+    padding: 3px 10px; border-radius: 12px; margin-bottom: 18px;
+  }
+  section.block p { margin-bottom: 16px; text-align: justify; }
+  section.block h3 { font-size: 18px; color: var(--primary); margin: 22px 0 10px; }
+  figure { margin: 26px 0; text-align: center; }
+  figure img { max-width: 100%; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 4px 18px rgba(23,54,93,.08); }
+  figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
+  .card {
+    background: var(--bg-soft); border-left: 4px solid var(--accent);
+    border-radius: 8px; padding: 18px 22px; margin: 20px 0;
+  }
+  .card ol { padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
+  .refs { background: var(--bg-soft); border-radius: 10px; padding: 24px 28px; }
+  .refs li { margin-bottom: 10px; font-size: 15px; }
+  .refs ol { padding-left: 20px; }
+  .refs a { color: var(--accent); text-decoration: none; border-bottom: 1px dashed var(--accent); }
+  .refs a:hover { border-bottom: 1px solid var(--accent); }
+  footer {
+    background: #0F2A4A; color: #cfe0f0; padding: 40px 24px; font-size: 14px;
+  }
+  footer .inner { max-width: 860px; margin: 0 auto; }
+  footer h4 { color: #fff; margin-bottom: 10px; }
+  footer p { margin-bottom: 8px; }
+  @media (max-width: 600px) {
+    header.hero h1 { font-size: 26px; }
+    main { padding: 28px 18px 60px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="kicker">INT6140 · 工作与人力的未来趋势 · 个人数字化反思作品集</div>
+  <h1>从夜间巡房到人机共护</h1>
+  <div class="sub">具身智能照护机器人在香港安老院夜间照护中的工作重塑与员工福祉设计</div>
+  <div class="meta">姓名：唐连智　·　学号：1179762</div>
+</header>
+
+<nav class="toc">
+  <a href="#m1">个人画像与工作哲学</a>
+  <a href="#m2">前沿科技深度剖析</a>
+  <a href="#m3">员工福祉创新设计</a>
+  <a href="#m4">反思与行动路线图</a>
+  <a href="#refs">参考文献</a>
+  <a href="#decl">AI 使用声明</a>
+</nav>
+
+<main>
+
+  <section class="block" id="m1">
+    <h2>一、个人职业画像与未来工作哲学</h2>
+    <p>在香港读研的这一年，我发现香港的老龄化日益严重，截止到 2026 年，香港 65 岁及以上人口占比已达 24.3%。我所在的社区时常能在安老院和社福机构的报道里看到同一类画面：夜班护理员一个人要照看几十位长者，整晚在走廊来回巡房、协助翻身、回应呼叫铃，天没亮就已经腰酸背痛。这个画面让我开始思考一个问题——现如今的技术已经能实现自动驾驶、思考千禧年的数学问题，为什么照顾长者这样沉重、这样需要体力的工作，反而迟迟等不来真正的帮手。</p>
+    <p>带着这个疑问，我思考了自己关于「未来工作」的看法：技术应当把人从重复、危险、体力消耗过大的劳动里解放出来，技术要为人服务，与此同时，也不能取代人与人之间那部分真正有价值的关怀。这份作品集讨论的具身智能照护机器人，正是我检验这条信念的一个具体入口。</p>
+  </section>
+
+  <section class="block" id="m2">
+    <h2>二、前沿科技深度剖析：具身智能如何重塑夜间照护</h2>
+    <span class="tag">前沿科技 × 工作重塑</span>
+
+    <h3>2.1 具身智能是什么</h3>
+    <p>传统意义上的「人工智能」大多停留在屏幕背后，而具身智能（Embodied AI）的不同之处在于，它拥有一副可以移动、可以施力的身体，通过与物理环境的「感知—行动」闭环来完成任务[1]。具体到本文讨论的照护机器人，它通常由三块拼起来：视觉、触觉、力觉等多模态感知，负责「看懂」房间和长者的状态；基于大模型的决策能力，负责把一句「帮陈伯翻个身」翻译成一系列动作步骤；机械臂与移动底盘，则把决策真正落到手上。三者合在一起，机器人就既能「看」，也能「做」了。</p>
+    <p>必须诚实说明一点：具身智能在实验室里已能完成很多精细操作，但在真实养老院里，直接接触长者的动作——翻身、搀扶、扶抱——因为力控精度和触觉灵敏度还不够成熟，目前仍处于探索阶段。因此本文把分析重心放在已经相对可靠、也更贴近夜间照护现实的部分：自主巡检、跌倒预警、异常分级，以及递物、提醒这类低风险的物理协助。</p>
+    <figure>
+      <img src="images/fig3_loop.png" alt="具身智能照护机器人的感知—行动闭环">
+      <figcaption>图 1　具身智能照护机器人的感知—行动闭环</figcaption>
+    </figure>
+
+    <h3>2.2 工作流程的重塑</h3>
+    <p>过去夜班护理员的工作是一条直线：定时巡房、人工观察、听见呼叫铃再赶过去、最后手写交班记录。整条流程高度依赖人的体力和注意力，任何一个环节疏忽，都可能酿成跌倒、压疮这类后果。引入具身智能之后，流程被重新切分：机器人负责持续巡检和跌倒预警，把异常按风险分级；低风险提示进入待核清单，高风险警报由护理员第一时间到现场确认；确认需要体力协助时，机器人承担移位、递物这类动作；交接班则变成数字化的记录和复盘。换句话说，机器人把「看」和一部分「做」接了过去，护理员的时间被重新导向判断、沟通和安抚。下图直观呈现了这两条流程的差异。</p>
+    <figure>
+      <img src="images/fig2_workflow.png" alt="夜间照护人机共护工作流重构图">
+      <figcaption>图 2　夜间照护「人机共护」工作流重构图</figcaption>
+    </figure>
+
+    <h3>2.3 雇佣形态：替代还是增强</h3>
+    <p>当技术进入照护行业，人们普遍担心的问题是「机器人会不会抢走护理员的饭碗」。这个问题的答案，其实比「会」或「不会」要复杂。关于人工智能就业效应的研究早已指出，技术对劳动力市场同时存在替代与创造两股力量，长期来看两者并存，关键在于劳动者能否完成技能的迁移[2]。而养老服务行业的特殊之处在于，它面对的首先不是「人太多」，而是「人不够」。</p>
+    <p>香港目前所遇的困难是严峻的。政府统计处的推算显示，到 2046 年香港 65 岁及以上长者将达约 274 万人，占总人口约 36%；社会福利署的数据则显示，安老院舍宿位总数只有约 3.9 万个。更要紧的是人手：劳工及福利局向立法会提交的数字显示，本地护理员由 2022 年底约 8001 人减至约 7065 人。就整体情况来说，机器人更现实的角色是补足缺口，而不是挤掉人。内地研究同样印证了这一点：养老护理员数量远不能满足需求，供给不足与结构失衡才是主要矛盾[3]，而老龄化进程又进一步放大了护理人力供需的紧张程度[7]。从这个角度看，具身智能在夜间照护中的定位，更接近「增强」而非「替代」。</p>
+
+    <h3>2.4 技能图谱的迁移</h3>
+    <p>技术不会让护理员消失，但会让护理员的工作内容发生实实在在的迁移。过去夜班护理员最被看重的是体力和耐性；当巡检和移位这类体力活交给机器人后，真正稀缺的能力变成了另一组：看懂机器人发出的警报、判断哪些是真风险哪些是误报、监督机器人的接触力度是否安全、以及在长者紧张时给予机器给不了的情感安抚。与此同时，机器人在房间里持续采集数据，也让「如何保护长者隐私、如何界定数据用途」成为一种新的职业素养。下面的雷达图对比了这套技能结构在引入具身智能前后的变化。</p>
+    <figure>
+      <img src="images/fig1_skill_radar.png" alt="夜班护理员技能雷达图">
+      <figcaption>图 3　夜班护理员技能图谱：现状 vs 具身智能介入后</figcaption>
+    </figure>
+  </section>
+
+  <section class="block" id="m3">
+    <h2>三、员工福祉创新设计：人机共护夜间照护协议</h2>
+    <span class="tag">设计思维 × 员工福祉</span>
+    <p>技术本身不自动带来福祉，关键看它被怎么组织。如果只把机器人当作「多请一个不睡觉的护工」，那护理员面对的可能不是减负，而是新的压力源。护士群体对护理机器人的态度，其实比想象中要审慎：一项对 978 名临床护士的调查发现，虽然多数人欢迎机器人分担翻身、巡视、床椅转移这类高强度、重复性的基础工作，但他们真正关心的是机器人的安全性、操作难易程度，以及技术伦理风险[5]。另一项质性研究更直接地点出了三重担忧：担心机器人伤害患者安全、担心责任界定模糊、担心自己的工作模式被突然打乱[6]。</p>
+    <p>按照上述思路，我尝试用设计思维提出一项名为「人机共护夜间照护协议」的机制。它的基本原则是：<strong>机器只做监测、分级和低风险的体力协助，凡是直接接触长者的操作，必须由护理员在场确认。</strong></p>
+    <div class="card">
+      <ol>
+        <li>设「力控安全边界」，明确机器人接触力的上限和动作速度上限，超出即停；</li>
+        <li>告警分级，低风险进入待核清单，高风险才触发人工到场，从源头减少「警报疲劳」；</li>
+        <li>个人响应数据不用于惩罚性绩效，避免护理员被机器反向监督；</li>
+        <li>护理员参与告警阈值和流程的修订，让使用机器的人对规则有发言权。</li>
+      </ol>
+    </div>
+    <p>这套机制对应课程里反复强调的员工福祉五要素：安全边界回应「防止伤害」，参与规则修订回应「被重视感」，把人手释放到情感照护回应「连接与社区」和「成长机会」，而把夜班从无休止的体力消耗里解脱出来，则直接关系到护理员的身心健康与工作生活平衡。它背后还有一个现实背景：养老护理员的高流失率，很大程度正源于薪酬低、负荷重、缺乏职业认同[4]，而一份被技术真正「减负」、而不是被技术「盯住」的工作，才留得住人。</p>
+  </section>
+
+  <section class="block" id="m4">
+    <h2>四、学习反思与未来行动路线图</h2>
+    <span class="tag">反思历程 × 职业路线图</span>
+    <h3>4.1 认知的转变</h3>
+    <p>回顾这个学期课程的学习，我最大的认知变化，是对「技术与人的关系」的理解。开学之初，我倾向于把技术当作一种外来的、会「替代」人的力量；但沿着历史视角一路看下来，我意识到技术从来不是空中楼阁，而是通过组织、制度和人的选择才真正落地。用课程里社会技术系统的说法讲，决定结果的从来不只是设备，而是「技术 + 人 + 组织」这套系统整体如何运转。具身智能照护机器人就是一个现成的例子：它能不能改善护理员的工作，不取决于机械臂有多灵巧，而取决于我们有没有一套「人机共护」的协议去承接它。</p>
+    <h3>4.2 未来行动路线</h3>
+    <p>短期内，我会系统补上健康科技与人机交互方面的知识，持续跟进香港安老科技的政策与试点，并学习用数据去判断一项技术是否真的改善了照护质量。中期我计划争取进入安老科技企业或长者服务机构实习，亲眼看看一线护理员是如何与机器人打交道的，验证自己纸面上的判断。长期来看，我希望把「长者服务 + 科技」确定为一个可以深耕的方向，无论将来是做产品、做研究还是做政策，都能带着「以人为本」这一条底线往前走。</p>
+    <p>说到底，具身智能不会取代照护者，它只是把照护工作里那些最沉重的部分接了过去，好让护理员把精力放回那些真正需要人来做的事上。这正是我希望自己未来能参与推动的那件事。</p>
+  </section>
+
+  <section class="block" id="refs">
+    <h2>参考文献</h2>
+    <div class="refs">
+      <ol>
+        <li>王文晟, 谭宁, 黄凯, 等. 基于大模型的具身智能系统综述[J]. 自动化学报, 2025, 51(1): 1-19. <a href="https://aas.net.cn/article/doi/10.16383/j.aas.c240542" target="_blank" rel="noopener">原文链接</a></li>
+        <li>杨伟国, 邱子童, 吴清军. 人工智能应用的就业效应研究综述[J]. 中国人口科学, 2018(5): 109-119. <a href="https://search.napstic.cn/literature/periodical/010zgrkkx201805010" target="_blank" rel="noopener">原文链接</a></li>
+        <li>丁雪萌, 孙健. 我国养老服务劳动力供给的宏观影响因素分析[J]. 江汉学术, 2021, 40(2): 16-23. <a href="https://search.napstic.cn/literature/periodical/010jhdxxb-rwkxb202102002" target="_blank" rel="noopener">原文链接</a></li>
+        <li>郭剑平, 方文岚. 养老护理员"合伙人"激励机制构建研究——基于恶性循环理论视角[J]. 卫生软科学, 2022, 36(7): 19-23. <a href="https://doi.org/10.3969/j.issn.1003-2800.2022.07.005" target="_blank" rel="noopener">原文链接</a></li>
+        <li>谷元静, 史婷奇, 郭赛男, 等. 基于Kano模型的临床护士对护理机器人应用场景需求调查[J]. 护理学杂志, 2023, 38(11): 53-58. <a href="https://doi.org/10.3870/j.issn.1001-4152.2023.11.053" target="_blank" rel="noopener">原文链接</a></li>
+        <li>姚宇哲, 周祎敏, 毕轩懿, 等. 三级综合医院护士对护理机器人感知的质性研究[J]. 中华现代护理杂志, 2024, 30(9): 1131-1136. <a href="https://cs.medjournals.cn/article/doi/full/10.3760/cma.j.cn115682-20231206-02467" target="_blank" rel="noopener">原文链接</a></li>
+        <li>徐燊杰, 徐淑芸, 郑群元, 等. 基于人口老龄化的护理人力资源配置供需协调研究[J]. 卫生软科学, 2026, 40(9): 52-57. <a href="https://openir.whu.edu.cn/AchievementDetail/cnki_a3bd1f7a-20ad-4516-9f8a-aa5e54c18643" target="_blank" rel="noopener">原文链接</a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="decl">
+    <h2>AI 使用声明与公开访问说明</h2>
+    <div class="card">
+      <p><strong>生成式 AI 使用声明</strong>：本作品集借助生成式 AI 工具辅助完成选题构思、文献检索、正文初稿撰写与图表生成；本人对全部观点、数据与文献进行了逐条核验，并对正文与图表进行了修改与最终定稿。所有事实性数据均已核对原始来源。</p>
+      <p><strong>数据来源说明</strong>：香港人口推算出自政府统计处；院舍宿位数字出自社会福利署；护理人手数字出自劳工及福利局向立法会提交的数据。</p>
+      <p><strong>归档说明</strong>：本在线作品集另有 PDF 离线归档版本，随作业一并提交，内容与本页一致。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <h4>INT6140 · 从夜间巡房到人机共护</h4>
+    <p>姓名：唐连智　学号：1179762</p>
+  </div>
+</footer>
+
+</body>
+</html>
